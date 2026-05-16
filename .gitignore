@@ -1,0 +1,14 @@
+build/
+gpu_openroad_accel
+libopenroadgpu.a
+*.o
+*.a
+*.orax
+*.out
+*.guide
+*_segments.txt
+*_placed.def
+*_routed.def
+__pycache__/
+*.pyc
+.DS_Store
